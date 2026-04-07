@@ -1,0 +1,6 @@
+FROM node:18-alpine
+WORKDIR /app # create app folder in container and set it as the working directory
+COPY package*.json ./
+COPY . .
+RUN npm install
+CMD ["npm", "start"]

@@ -1,0 +1,7 @@
+version: '3.8'
+services:
+  node_app_service:
+    build: ../
+    container_name: node-app-container
+    ports:
+      - "3000:3000"
